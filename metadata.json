@@ -1,0 +1,6 @@
+{
+  "name": "Hoor Mahal by Dil Luxury Beauty Saloon",
+  "description": "Premium luxury ladies beauty salon and bridal studio website with WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

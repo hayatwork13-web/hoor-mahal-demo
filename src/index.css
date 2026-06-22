@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-salon-pink: #F8E8EE;
+  --color-salon-gold: #D4AF37;
+  --color-salon-gold-hover: #C59F2D;
+  --color-salon-charcoal: #333333;
+  --color-salon-bg: #FFF9FB;
+  
+  --font-display: "Playfair Display", "Didot", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-salon-charcoal bg-salon-bg;
+    scroll-behavior: smooth;
+  }
+}
